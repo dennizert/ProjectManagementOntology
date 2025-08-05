@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#appliesTool">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/project-management-ontology#Process"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/project-management-ontology#ToolTechnique"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#ProjectRequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Outcome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/project-management-ontology#WorkProduct"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#producesWorkProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/project-management-ontology#ProjectProcess"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/project-management-ontology#WorkProduct"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#producesOutput">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/project-management-ontology#Process"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/project-management-ontology#Output"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Output">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#hasRequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/project-management-ontology#Project"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/project-management-ontology#ProjectRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#PlanStakeholderEngagement_EquivalentClass">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#hasProjectProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/project-management-ontology#Project"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/project-management-ontology#ProjectProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#usesInput">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/project-management-ontology#Process"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/project-management-ontology#Input"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#ProjectManager">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/project-management-ontology#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/project-management-ontology#Role"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#EngageStakeholders">
+    <rdf:type rdf:resource="http://www.semanticweb.org/project-management-ontology#ProjectManagementProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#ProjectSituation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Portfolio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Stakeholder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/project-management-ontology#Role"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Service">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/project-management-ontology#WorkProduct"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#OrganizationalEntity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#ProjectGoal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#hasProjectGoal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/project-management-ontology#Project"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/project-management-ontology#ProjectGoal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#EngineeringProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/project-management-ontology#Process"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#createsDeliverable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/project-management-ontology#ProjectProcess"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/project-management-ontology#Deliverable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Artifact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/project-management-ontology#WorkProduct"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#impliesSituation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/project-management-ontology#ProjectGoal"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/project-management-ontology#ProjectSituation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#StakeholderEngagementPlan">
+    <rdf:type rdf:resource="http://www.semanticweb.org/project-management-ontology#Output"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Project">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#PlanStakeholderEngagement">
+    <rdf:type rdf:resource="http://www.semanticweb.org/project-management-ontology#ProjectManagementProcess"/>
+    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/project-management-ontology#PlanStakeholderEngagement_EquivalentClass"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#ProjectManagementProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/project-management-ontology#Process"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#ToolTechnique">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#ProjectProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/project-management-ontology#Process"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#performedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/project-management-ontology#Process"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/project-management-ontology#Role"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#WorkProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Role">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Process">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#ProjectResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Input">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Deliverable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/project-management-ontology#WorkProduct"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#StakeholderRegister">
+    <rdf:type rdf:resource="http://www.semanticweb.org/project-management-ontology#Input"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/project-management-ontology#Program">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
